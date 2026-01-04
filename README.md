@@ -1,0 +1,1 @@
+# Open the index.html file to access both guess.html and stopwatch.html at one place
